@@ -12,3 +12,4 @@ build/
 logs/
 output/
 .env
+.github/
